@@ -1,0 +1,172 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  color: white;
+  text-decoration: none;
+}
+
+#navbar {
+  height: 60px;
+  background-color: #0f1111;
+}
+#logo {
+  font-size: 25px;
+  color: #f08804;
+}
+
+#Button {
+  background-color: #f08804;
+}
+
+a {
+  margin-right: 220px;
+}
+
+#Search {
+  border: 2px solid black;
+}
+
+
+h1 {
+  color: white;
+  background-color: black;
+  text-align: center;
+}
+
+#shoes {
+  color: white;
+  background-color: black;
+  text-align: center;
+  margin-top: 50px;
+}
+
+#box1 {
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+  display: inline-block;
+  margin: 10px;
+  background-image: url(https://www.brandkiosk.in/cdn/shop/products/6600682939.jpg?v=1708090205);
+  background-size: contain;
+  margin-left: 60px;
+
+}
+
+#box2 {
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+  display: inline-block;
+  margin: 10px;
+  background-image: url(https://redtape.com/cdn/shop/files/RSO4055_1.jpg?v=1740074095);
+  background-size: contain;
+}
+
+#box3 {
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+  display: inline-block;
+  margin: 10px;
+  background-image: url(https://www.dukeindia.com/cdn/shop/files/FWOL700Black_1024x1024.jpg?v=1709100179);
+  background-size: contain;
+}
+
+#box4 {
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+  display: inline-block;
+  margin: 10px;
+  background-image: url(https://www.brandkiosk.in/cdn/shop/products/6278577943.jpg?v=1709313906&width=1946);
+  background-size: contain;
+}
+
+#box5 {
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+  display: inline-block;
+  margin: 10px;
+  background-image: url(https://m.media-amazon.com/images/I/71qx-ETtDPL._AC_UF1000,1000_QL80_.jpg);
+  background-size: contain;
+}
+
+#box6 {
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+  display: inline-block;
+  margin: 10px;
+  background-image: url(https://baccabucci.com/cdn/shop/products/MG_8727_03247e02-eedf-4081-b7ad-934edaf8bfe9_1200x.jpg?v=1635422653);
+  background-size: contain;
+}
+
+#box7 {
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+  display: inline-block;
+  margin: 10px;
+  background-image: url(https://image.made-in-china.com/2f0j00aNLiJDThbMze/Trendy-Summer-Slippers-Men-s-Casual-Sandals-Leather-Surface-Rubber-Flat-Sandals.webp);
+  background-size: contain;
+  margin-left: 60px;
+
+}
+
+#box8 {
+  width: 200px;
+  height: 200px;
+
+  border: 2px solid black;
+  display: inline-block;
+  margin: 10px;
+  background-image: url(https://rukminim2.flixcart.com/image/850/1000/l1jmc280/slipper-flip-flop/q/k/g/6-brd-695-birde-black-grey-original-imagd332qz4fcmhp.jpeg?q=90&crop=false);
+  background-size: contain;
+}
+
+#box9 {
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+  display: inline-block;
+  margin: 10px;
+  background-image: url(https://5.imimg.com/data5/ECOM/Default/2024/9/449911083/NG/UL/FZ/124918422/uraoy-512-500x500.webp);
+  background-size: contain;
+}
+
+#box10 {
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+  display: inline-block;
+  margin: 10px;
+  background-image: url(https://m.media-amazon.com/images/I/71tAR+1RRGL._AC_UY1000_.jpg);
+  background-size: contain;
+}
+
+#box11 {
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+  display: inline-block;
+  margin: 10px;
+ background-image: url(https://rukminim2.flixcart.com/image/612/612/xif0q/slipper-flip-flop/e/9/2/8-003-cloud-tan-doctor-health-super-soft-tan-original-imah7fyjwyvg7whb.jpeg?q=70);
+  background-size: contain;
+}
+
+#box12 {
+  width: 200px;
+  height: 200px;
+  border: 2px solid black;
+  display: inline-block;
+  margin: 10px;
+  background-image: url(https://rukminim2.flixcart.com/image/750/900/xif0q/slipper-flip-flop/f/e/r/-original-imagsuvnmghqxsek.jpeg?q=20&crop=false);
+  background-size: contain;
+}
+footer{
+  background-color: black;
+  color: white;
+  text-align: center;
+  height: 60px;
+}
